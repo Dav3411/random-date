@@ -203,7 +203,7 @@
   .item-body { display: grid; gap: 4px; padding: 14px 16px 16px; }
   .item-name { font: 400 clamp(2rem, 9vw, 2.8rem)/1.1 var(--font-display); overflow-wrap: anywhere; }
   /* 카테고리 아래 예시(삼겹살 · 소고기 · …). 돌아가는 동안엔 비워 두되 자리는 남겨, 멈출 때 카드가 덜컥 커지지 않게 */
-  .item-ex { min-height: 1.35em; font-size: .85rem; font-weight: 600; line-height: 1.35; color: var(--muted); }
+  .item-ex { min-height: 1.35em; font-size: .85rem; font-weight: 600; line-height: 1.35; color: var(--muted); word-break: keep-all; }
   .item-card.is-rolling .item-name { color: var(--muted); }
   /* 사진 출처: 사진 오른쪽 아래에 작고 흐리게 */
   .item-credit {
@@ -378,7 +378,7 @@
   .course .k { font-size: .82rem; font-weight: 600; letter-spacing: .05em; color: var(--muted); }
   .course .v { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; font: 400 1.6rem/1.2 var(--font-display); }
   .course .v a { color: var(--ink); text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
-  .course .v small { font: 400 .85rem/1.4 var(--font-body); color: var(--muted); }
+  .course .v small { font: 400 .85rem/1.4 var(--font-body); color: var(--muted); word-break: keep-all; }
 
   .dot { flex: none; align-self: center; width: 14px; height: 14px; border-radius: 50%; background: var(--c); }
 

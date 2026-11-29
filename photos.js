@@ -8,41 +8,11 @@ const PHOTOS = {
    "license": "CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Hanjeongsik-05.jpg"
   },
-  "국밥": {
-   "src": "img/food/04.jpg",
-   "author": "Mar del Este",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Korean_soup_Sundae_gukbap_01.jpg"
-  },
-  "국수": {
-   "src": "img/food/05.jpg",
-   "author": "by jslander",
-   "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Korean.noodle-Kalguksu-01.jpg"
-  },
   "고깃집": {
    "src": "img/food/01.jpg",
    "author": "by hellochris",
    "license": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Korean.cuisine-Samgyeopsal-01.jpg"
-  },
-  "곱창": {
-   "src": "img/food/07.jpg",
-   "author": "뚱표아빠의 세상사는 이야기",
-   "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Gopchang_2.jpg"
-  },
-  "족발·보쌈": {
-   "src": "img/food/06.jpg",
-   "author": "국립국어원",
-   "license": "CC BY-SA 2.0 kr",
-   "page": "https://commons.wikimedia.org/wiki/File:Jokbal_2.jpg"
-  },
-  "닭요리": {
-   "src": "img/food/02.jpg",
-   "author": "by shizu k (shezzz) at Flickr",
-   "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Dakgalbi-01.jpg"
   },
   "해산물": {
    "src": "img/food/50.jpg",
@@ -62,35 +32,11 @@ const PHOTOS = {
    "license": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Nigiri_Sushi_(25966163204).jpg"
   },
-  "돈가스": {
-   "src": "img/food/24.jpg",
-   "author": "Minseong Kim",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Tonkatsu_of_Kimukatsu.jpg"
-  },
-  "샤브샤브": {
-   "src": "img/food/31.jpg",
-   "author": "漱石の猫",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Shabu-shabu_Sapporo.jpg"
-  },
   "양식": {
    "src": "img/food/33.jpg",
    "author": "Javier Somoza",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
-  },
-  "피자": {
-   "src": "img/food/34.jpg",
-   "author": "CDibisceglia",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pizza_Napoletana_Contemporanea.jpg"
-  },
-  "버거": {
-   "src": "img/food/36.jpg",
-   "author": "Mosa Meat",
-   "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Cultivated_hamburger,_2013.jpg"
   },
   "브런치": {
    "src": "img/food/37.jpg",
@@ -110,12 +56,6 @@ const PHOTOS = {
    "license": "CC BY 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Korean.snacks-Tteokbokki-08.jpg"
   },
-  "치킨": {
-   "src": "img/food/47.jpg",
-   "author": "Brian Chan tigerrulezzz",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Fried_Chicken_(Unsplash).jpg"
-  },
   "뷔페": {
    "src": "img/food/67.jpg",
    "author": "Narek75",
@@ -130,53 +70,23 @@ const PHOTOS = {
    "license": "CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Latte_art.jpg"
   },
-  "버블티": {
-   "src": "img/dessert/32.jpg",
-   "author": "Battlesnake1",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Pearl_Milk_Tea_in_Chun_Shui_Tang.jpg"
-  },
-  "생과일주스": {
-   "src": "img/dessert/34.jpg",
-   "author": "Shixart1985",
-   "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Fresh_fruit_and_juice_preparation_on_a_sunny_kitchen_countertop_with_vibrant_colors_and_healthful_options.jpg"
-  },
   "전통찻집": {
    "src": "img/dessert/30.jpg",
    "author": "Korea.net / Korean Culture and Information Service",
    "license": "CC BY-SA 2.0",
    "page": "https://commons.wikimedia.org/wiki/File:KOCIS_Korean_Tea_(4553954420).jpg"
   },
-  "디저트 카페": {
+  "디저트": {
    "src": "img/dessert/10.jpg",
    "author": "Nicolas Halftermeyer",
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Macarons,_French_made_mini_cakes.JPG"
-  },
-  "케이크": {
-   "src": "img/dessert/06.jpg",
-   "author": "Shisma",
-   "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Shortcake_slice.jpg"
-  },
-  "와플·크로플": {
-   "src": "img/dessert/14.jpg",
-   "author": "Andy Li",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Belgian_waffles_%26_fruit_-_Brewhouse_%26_Kitchen_2026-04-14.jpg"
   },
   "베이커리": {
    "src": "img/dessert/38.jpg",
    "author": "Herry Wibisono (herryway)",
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:Croissants_au_beurre_(18953292873).jpg"
-  },
-  "도넛": {
-   "src": "img/dessert/15.jpg",
-   "author": "Gaurav Dhwaj Khadka",
-   "license": "CC BY-SA 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Doughnut_2.jpg"
   },
   "아이스크림·빙수": {
    "src": "img/dessert/01.jpg",
@@ -347,18 +257,6 @@ const PHOTOS = {
    "author": "LinasD",
    "license": "CC BY-SA 4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Seoul_street_food_2011_march_20.jpg"
-  },
-  "와인바": {
-   "src": "img/play/50.jpg",
-   "author": "aimee castenell",
-   "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Wine_Institute_of_New_Orleans_-_Snackies.jpg"
-  },
-  "칵테일바": {
-   "src": "img/play/51.jpg",
-   "author": "Jonathan Hutchins",
-   "license": "CC BY-SA 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:The_1812_cocktail_bar_-_geograph.org.uk_-_5518559.jpg"
   }
  }
 };
