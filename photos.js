@@ -168,12 +168,6 @@ const PHOTOS = {
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Indoor_golf_simulator.JPG"
   },
-  "클라이밍": {
-   "src": "img/play/30.jpg",
-   "author": "John Kane",
-   "license": "CC0",
-   "page": "https://commons.wikimedia.org/wiki/File:Man_climbing_in_bouldering_gym.jpg"
-  },
   "영화관": {
    "src": "img/play/13.jpg",
    "author": "Eden, Janine and Jim from New York City",
@@ -240,7 +234,7 @@ const PHOTOS = {
    "license": "CC0",
    "page": "https://commons.wikimedia.org/wiki/File:Tarot_cards_-_3_card_spread_with_candles.jpg"
   },
-  "고양이카페": {
+  "동물 카페": {
    "src": "img/play/40.jpg",
    "author": "Petar Milošević",
    "license": "CC BY-SA 4.0",
